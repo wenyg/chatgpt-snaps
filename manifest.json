@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "description": "在 ChatGPT 网页中提供悬浮的 Prompt 快捷面板，支持一键插入预设提示词",
   "icons": {
-    "16": "icon16.svg",
-    "48": "icon48.svg",
-    "128": "icon128.svg"
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
   },
   "permissions": [
     "storage"

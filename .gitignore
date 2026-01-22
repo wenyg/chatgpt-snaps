@@ -9,3 +9,6 @@ Thumbs.db
 # 临时文件
 *.log
 *.tmp
+
+# 原始设计文件（保留源文件但不纳入版本控制）
+icon-source-*.png
